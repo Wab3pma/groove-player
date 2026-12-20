@@ -1,0 +1,2 @@
+ytmusicapi==1.12.3
+pyinstaller==6.11.1
